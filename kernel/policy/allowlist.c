@@ -9,17 +9,17 @@
 #include <linux/slab.h>
 #include <linux/types.h>
 #include <linux/version.h>
-#if LINUX_VERSION_CODE >= KERNEL_VERSION(4, 11, 0)
+#if LINUX_VERSION_CODE >= KERNEL_VERSION(7, 11, 0)
 #include <linux/sched/task.h>
 #else
 #include <linux/sched.h>
 #endif
-#if LINUX_VERSION_CODE >= KERNEL_VERSION(4, 14, 0)
+#if LINUX_VERSION_CODE >= KERNEL_VERSION(7, 14, 0)
 #include <linux/compiler_types.h>
 #endif
 #include <linux/kref.h>
 
-#if LINUX_VERSION_CODE < KERNEL_VERSION(3, 9, 0)
+#if LINUX_VERSION_CODE < KERNEL_VERSION(7, 9, 0)
 // hashtable.h, list.h, rculist.h
 // ref: https://github.com/torvalds/linux/commit/b67bfe0d42cac56c512dd5da4b1b347a23f4b70a
 #include "compat/backport/hashtable.h"
